@@ -1,0 +1,19 @@
+{
+    "items": [
+        {
+            "id": 1,
+            "checked": true,
+            "desc": "Learn React"
+        },
+        {
+            "id": 2,
+            "checked": false,
+            "desc": "Practice JavaScript"
+        },
+        {
+            "id": 3,
+            "checked": false,
+            "desc": "Watch Springboot tutorial"
+        }
+    ]
+}
